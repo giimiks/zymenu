@@ -1,0 +1,9 @@
+files:
+
+window.zig = window creation, rendering
+process.zig = process orchestration
+query.zig = program searches
+shell.zig = shell command execution
+cache.zig = caching user choices for opened apps to create a priority list
+config.zig = config creation
+
